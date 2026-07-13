@@ -1,0 +1,7 @@
+{
+  "name": "Milo",
+  "description": "Advanced AI assistant app featuring multi-theme glass UI, voice calls, chat history, auto-titling, usage stats, export, and custom settings.",
+  "requestFramePermissions": ["RECORD_AUDIO"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
